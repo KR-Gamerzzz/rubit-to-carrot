@@ -1,0 +1,958 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    width:100%;
+    height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #FFF7F2 0%,
+        #FFEAF2 50%,
+        #EEF8FF 100%
+    );
+}
+
+
+/* ==========================
+   STORY CONTAINER
+========================== */
+
+.story-container{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+}
+
+
+/* ==========================
+   PAGE
+========================== */
+
+.page{
+
+    width:90%;
+    max-width:700px;
+
+    padding:45px;
+
+    text-align:center;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.45);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+
+    animation:pageFade 1.2s ease;
+}
+
+
+/* ==========================
+   PAGE 1
+========================== */
+
+#page1{
+
+    background:rgba(255,255,255,.50);
+}
+
+.intro-rubit{
+
+    margin-bottom:25px;
+}
+
+
+/* sit.gif */
+
+.character{
+
+    width:230px;
+
+    height:auto;
+
+    user-select:none;
+    pointer-events:none;
+
+    animation:rubitFloat 3.5s ease-in-out infinite;
+}
+
+
+/* ==========================
+   TEXT
+========================== */
+
+h1{
+
+    font-size:38px;
+
+    color:#7B5464;
+
+    margin-bottom:20px;
+
+    animation:fadeUp .9s ease;
+}
+
+
+p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:#666;
+
+    animation:fadeUp 1.4s ease;
+}
+
+
+/* ==========================
+   BUTTON
+========================== */
+
+button{
+
+    margin-top:35px;
+
+    padding:15px 38px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    background:#FFD7E6;
+
+    color:#7B5464;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    box-shadow:0 10px 20px rgba(255,183,210,.35);
+}
+
+button:hover{
+
+    transform:translateY(-5px);
+
+    background:#FFC5DA;
+}
+
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes rubitFloat{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-14px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+@keyframes pageFade{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.95);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .page{
+
+        padding:28px;
+
+    }
+
+    .character{
+
+        width:180px;
+
+    }
+
+    h1{
+
+        font-size:30px;
+
+    }
+
+    p{
+
+        font-size:16px;
+
+    }
+
+}
+/* ==========================
+   PAGE 2
+========================== */
+
+#page2{
+
+    background:linear-gradient(
+        135deg,
+        #FFF5EF,
+        #FFF9E8,
+        #FFF0F6
+    );
+
+}
+
+
+/* Character Container */
+
+.characters{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-end;
+
+    gap:35px;
+
+    margin-bottom:25px;
+
+}
+
+
+/* Rubit */
+
+.rubit{
+
+    width:190px;
+
+    animation:rubitFloat 3s ease-in-out infinite;
+
+}
+
+
+/* Carrot */
+
+.carrot{
+
+    width:170px;
+
+    animation:carrotFloat 2.8s ease-in-out infinite;
+
+}
+
+
+/* Heading */
+
+#page2 h1{
+
+    margin-bottom:18px;
+
+}
+
+
+/* Text */
+
+#page2 p{
+
+    max-width:520px;
+
+    margin:auto;
+
+}
+
+
+/* Button */
+
+#page2 button{
+
+    margin-top:35px;
+
+}
+
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes carrotFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px) rotate(2deg);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .characters{
+
+        gap:15px;
+
+    }
+
+    .rubit{
+
+        width:150px;
+
+    }
+
+    .carrot{
+
+        width:135px;
+
+    }
+
+}
+/* ==========================
+   PAGE 3 - MEMORIES
+========================== */
+
+#page3{
+
+    background:linear-gradient(
+        135deg,
+        #EEF7FF,
+        #F8F4FF,
+        #FFF7F2
+    );
+
+}
+
+
+/* Memory Scene */
+
+.memory-scene{
+
+    margin-bottom:25px;
+
+}
+
+
+.memory-rubit{
+
+    width:210px;
+
+    animation:memoryFloat 4s ease-in-out infinite;
+}
+
+
+/* Heading */
+
+#page3 h1{
+
+    color:#6d5875;
+
+    margin-bottom:20px;
+
+}
+
+
+/* Paragraph */
+
+#page3 p{
+
+    max-width:540px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    color:#666;
+
+}
+
+
+/* Button */
+
+#page3 button{
+
+    margin-top:35px;
+
+}
+
+
+/* Floating sparkles */
+
+.memory-scene::after{
+
+    content:"✨ ✦ ✨";
+
+    display:block;
+
+    margin-top:12px;
+
+    font-size:24px;
+
+    letter-spacing:10px;
+
+    animation:twinkle 2.5s infinite;
+}
+
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes memoryFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+@keyframes twinkle{
+
+    0%,100%{
+
+        opacity:.4;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .memory-rubit{
+
+        width:170px;
+
+    }
+
+}
+/* ==========================
+   PAGE 4 - THANK YOU
+========================== */
+
+#page4{
+
+    background:linear-gradient(
+        135deg,
+        #FFF1F6,
+        #FFF8E8,
+        #FFFDF7
+    );
+
+}
+
+
+/* Rose Scene */
+
+.rose-scene{
+
+    margin-bottom:25px;
+
+}
+
+
+.rose-rubit{
+
+    width:220px;
+
+    animation:roseFloat 3.8s ease-in-out infinite;
+}
+
+
+/* Heading */
+
+#page4 h1{
+
+    color:#a14f72;
+
+    margin-bottom:20px;
+
+}
+
+
+/* Paragraph */
+
+#page4 p{
+
+    max-width:540px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    color:#666;
+
+}
+
+
+/* Thank You */
+
+#page4 strong{
+
+    color:#d94d7b;
+
+    font-size:22px;
+
+}
+
+
+/* Button */
+
+#page4 button{
+
+    margin-top:35px;
+
+}
+
+
+/* Floating Hearts */
+
+.rose-scene::after{
+
+    content:"♡   ♡   ♡";
+
+    display:block;
+
+    margin-top:15px;
+
+    font-size:28px;
+
+    color:#ff9fc0;
+
+    letter-spacing:12px;
+
+    animation:heartGlow 2.8s infinite;
+
+}
+
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes roseFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+@keyframes heartGlow{
+
+    0%,100%{
+
+        opacity:.4;
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .rose-rubit{
+
+        width:180px;
+
+    }
+
+}
+/* ==========================
+   PAGE 5 - GOODBYE
+========================== */
+
+#page5{
+
+    background:linear-gradient(
+        135deg,
+        #FFF9EE,
+        #FFF5F9,
+        #FFFDFB
+    );
+
+}
+
+
+/* Rubit */
+
+.goodbye-scene{
+
+    margin-bottom:25px;
+
+}
+
+
+.goodbye-rubit{
+
+    width:215px;
+
+    animation:goodbyeFloat 4s ease-in-out infinite;
+}
+
+
+/* Heading */
+
+#page5 h1{
+
+    color:#87616d;
+
+    margin-bottom:20px;
+
+}
+
+
+/* Paragraph */
+
+#page5 p{
+
+    max-width:560px;
+
+    margin:auto;
+
+    line-height:1.9;
+
+    color:#666;
+
+}
+
+
+/* Exit Button */
+
+#page5 button{
+
+    margin-top:40px;
+
+    padding:16px 42px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#FFD7E6;
+
+    color:#7b5364;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:0 10px 22px rgba(255,180,205,.35);
+
+}
+
+
+#page5 button:hover{
+
+    transform:translateY(-4px) scale(1.05);
+
+    background:#FFC8DD;
+
+}
+
+
+/* Little stars */
+
+.goodbye-scene::after{
+
+    content:"✦ ✨ ✦";
+
+    display:block;
+
+    margin-top:14px;
+
+    font-size:26px;
+
+    letter-spacing:10px;
+
+    color:#F4C542;
+
+    animation:starsGlow 3s infinite;
+
+}
+
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes goodbyeFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+@keyframes starsGlow{
+
+    0%,100%{
+
+        opacity:.4;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+    .goodbye-rubit{
+
+        width:175px;
+
+    }
+
+}
+/* ==========================
+   PAGE VISIBILITY
+========================== */
+
+.page{
+
+    display:none;
+
+    animation:pageFade .8s ease;
+
+}
+
+.page.active{
+
+    display:block;
+
+}
+/* ==========================
+   FINAL PAGE
+========================== */
+
+#final{
+
+    display:none;
+
+    text-align:center;
+
+}
+
+#final.active{
+
+    display:block;
+
+    animation:pageFade .8s ease;
+
+}
+
+.goodbye-rabbit{
+
+    width:220px;
+
+}
+
+
+/* Hidden Bunny */
+
+#hiddenRabbit{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    display:none;
+
+    padding:14px 18px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.85);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    text-align:center;
+
+    cursor:pointer;
+
+    z-index:9999;
+
+}

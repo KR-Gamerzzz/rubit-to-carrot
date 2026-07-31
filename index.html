@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Love Without Pressure 🐰</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+<audio id="bgMusic" loop>
+
+    <source src="ceeprolific-kiss-the-rain-274811.mp3" type="audio/mpeg">
+
+</audio>
+
+
+
+<div class="story-container">
+
+
+
+<!-- =========================
+        PAGE 1
+========================= -->
+
+<section class="page active" id="page1">
+
+    <div class="intro-rubit">
+
+        <img src="assets/sit.gif" alt="Rubit" class="character">
+
+    </div>
+
+    <h1>
+        Hey... This is Rubit 🐰
+    </h1>
+
+    <p>
+
+        I wanted to tell you a little story...
+
+        <br><br>
+
+        Not a story that asks for anything.
+
+        <br>
+
+        Not a story that wants to change anything.
+
+        <br><br>
+
+        Just a tiny story...
+
+        filled with smiles,
+
+        warm memories,
+
+        and a little gratitude.
+
+    </p>
+
+    <button onclick="nextPage()">
+
+        Listen to Rubit's Story 🌱
+
+    </button>
+
+</section>
+<!-- =========================
+        PAGE 2
+========================= -->
+
+<section class="page" id="page2">
+
+    <div class="characters">
+
+        <img src="assets/sit.gif" class="character rubit" alt="Rubit">
+
+        <img src="assets/crt.gif" class="character carrot" alt="Carrot">
+
+    </div>
+
+    <h1>
+        Then... Carrot came along 🥕
+    </h1>
+
+    <p>
+
+        One day, a tiny carrot quietly walked
+        into Rubit's little world.
+
+        <br><br>
+
+        Nothing extraordinary happened...
+
+        <br>
+
+        Just little conversations,
+
+        little smiles,
+
+        and moments that slowly became beautiful memories.
+
+    </p>
+
+    <button onclick="nextPage()">
+
+        Let's continue ✨
+
+    </button>
+
+</section>
+<!-- =========================
+        PAGE 3
+========================= -->
+
+<section class="page" id="page3">
+
+    <div class="memory-scene">
+
+        <img src="assets/sit.gif" class="character memory-rubit" alt="Rubit remembering memories">
+
+    </div>
+
+    <h1>
+        The little things... 🌙
+    </h1>
+
+    <p>
+
+        It was never about grand moments.
+
+        <br><br>
+
+        It was the random conversations,
+        the unexpected smiles,
+        and the comfort of simply knowing
+        someone was there.
+
+        <br><br>
+
+        Looking back now...
+        those ordinary moments
+        quietly became extraordinary memories.
+
+    </p>
+
+    <button onclick="nextPage()">
+
+        One more page 💛
+
+    </button>
+
+</section>
+<!-- =========================
+        PAGE 4
+========================= -->
+
+<section class="page" id="page4">
+
+    <div class="rose-scene">
+
+        <img src="assets/rose.gif" class="character rose-rubit" alt="Rubit holding a rose">
+
+    </div>
+
+    <h1>
+        This isn't a goodbye gift... 🌹
+    </h1>
+
+    <p>
+
+        This little rose isn't asking
+        for anything in return.
+
+        <br><br>
+
+        It's simply Rubit's way of saying...
+
+        <br><br>
+
+        <strong>Thank you.</strong>
+
+        <br><br>
+
+        Thank you for the smiles.
+
+        <br>
+
+        Thank you for the memories.
+
+        <br>
+
+        And thank you for being
+        a beautiful part of this little story.
+
+    </p>
+
+    <button onclick="nextPage()">
+
+        One last page 🌅
+
+    </button>
+
+</section>
+<!-- =========================
+        PAGE 5
+========================= -->
+
+<section class="page" id="page5">
+
+    <div class="goodbye-scene">
+
+        <img src="assets/sit.gif" class="character goodbye-rubit" alt="Rubit smiling">
+
+    </div>
+
+    <h1>
+        Every story has a beautiful ending... 🌅
+    </h1>
+
+    <p>
+
+        Maybe this is where
+        our little story ends.
+
+        <br><br>
+
+        But endings don't erase
+        the happiness that came before them.
+
+        <br><br>
+
+        Thank you for reading
+        Rubit's little story.
+
+        <br><br>
+
+        I hope life gives you
+        countless reasons to smile.
+
+        <br><br>
+
+        Take care,
+        Carrot. 🥕💛
+
+    </p>
+
+    <button onclick="exitStory()">
+
+        Tap to Exit 🌻
+
+    </button>
+
+</section>
+<!-- FINAL PAGE -->
+
+<section class="page" id="final">
+
+    <div class="final-scene">
+
+        <img src="assets/goodbye.gif"
+             class="character goodbye-rabbit"
+             alt="Rubit walking away">
+
+        <h1>Until we meet again... 🌻</h1>
+
+        <p>
+            Thank you for spending
+            a little time with Rubit.
+
+            <br><br>
+
+            Some stories don't stay forever...
+
+            <br>
+
+            but they always leave
+            a warm smile behind.
+
+            <br><br>
+
+            Take care,
+            Carrot. 💛
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<div id="hiddenRabbit">
+
+    <img src="assets/sit.gif" width="90" alt="Rubit">
+
+    <p>
+
+        Still here...? 💛
+
+        <br><br>
+
+        I guess goodbyes
+        are never that easy.
+
+    </p>
+
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
